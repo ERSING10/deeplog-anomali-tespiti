@@ -8,23 +8,23 @@ from egitim import erken_durdurarak_egit, hepsini_calistir
 from modeller import MODELLER, model_kur
 from veri import H, dizileri_oku, egitim_dogrulama_ayir, json_yaz, pencere_tablosu
 
-DIGER_H = [3, 5, 8, 12]     # pencere boyutunun etkisi için, 3 tohum
+DIGER_H = [3, 5, 8, 12]     # pencere boyutunun etkisi için, 3 seed
 
 
 def deneyi_calistir(deney):
-    model_adi, h, isaretli, tohum = deney
-    hiz, yigin = secilen_ayar(model_adi)
+    model_adi, h, isaretli, seed = deney
+    learning_rate, batch_size = secilen_ayar(model_adi)
     egitim, dogrulama = egitim_dogrulama_ayir(dizileri_oku("hdfs_train"))
 
     # 1) Modeli eğit
     baslangic = time.time()
-    model = model_kur(model_adi, h, tohum)
+    model = model_kur(model_adi, h, seed)
     gecmis = erken_durdurarak_egit(
         model,
         pencere_tablosu(egitim, h, isaretli),
         pencere_tablosu(dogrulama, h, isaretli),
-        hiz,
-        yigin,
+        learning_rate,
+        batch_size,
     )
     sure = time.time() - baslangic
 
@@ -40,9 +40,9 @@ def deneyi_calistir(deney):
         "model": model_adi,
         "h": h,
         "isaretli": isaretli,
-        "tohum": tohum,
-        "ogrenme_hizi": hiz,
-        "yigin": yigin,
+        "seed": seed,
+        "learning_rate": learning_rate,
+        "batch_size": batch_size,
         "egitim_suresi_sn": sure,
         "gecmis": gecmis,
         "dogrulama_alarm": dogrulama_alarm,
@@ -56,11 +56,11 @@ def deney_listesi():
     deneyler = []
     for model_adi in MODELLER:
         for isaretli in [False, True]:
-            for tohum in range(5):
-                deneyler.append((model_adi, H, isaretli, tohum))
+            for seed in range(5):
+                deneyler.append((model_adi, H, isaretli, seed))
             for h in DIGER_H:
-                for tohum in range(3):
-                    deneyler.append((model_adi, h, isaretli, tohum))
+                for seed in range(3):
+                    deneyler.append((model_adi, h, isaretli, seed))
     return sorted(deneyler)
 
 

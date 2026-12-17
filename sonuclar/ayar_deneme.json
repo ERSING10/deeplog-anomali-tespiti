@@ -1,9 +1,9 @@
 [
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     1.6525986097888337,
@@ -389,9 +389,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     1.6450371572418083,
@@ -733,9 +733,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     1.545952126886922,
@@ -1141,9 +1141,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     2.1777108214483643,
@@ -1549,9 +1549,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     2.1472403683876373,
@@ -1957,9 +1957,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     2.0279150763612743,
@@ -2365,9 +2365,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     1.1307683051404704,
@@ -2585,9 +2585,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     1.141947437621339,
@@ -2777,9 +2777,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     1.0786994740059088,
@@ -2985,9 +2985,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     1.4748487585267491,
@@ -3205,9 +3205,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     1.5026979284452036,
@@ -3445,9 +3445,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     1.3851550074690107,
@@ -3689,9 +3689,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     0.7560900539408736,
@@ -3829,9 +3829,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     0.800999500084398,
@@ -3981,9 +3981,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     0.793080302640452,
@@ -4129,9 +4129,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     1.0559852466037147,
@@ -4301,9 +4301,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     1.1138868296607345,
@@ -4437,9 +4437,9 @@
  },
  {
   "model": "LSTM",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     1.0784708381319326,
@@ -4609,9 +4609,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     0.8804666553968952,
@@ -4777,9 +4777,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     0.8971442697875991,
@@ -4985,9 +4985,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.0003,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     0.9069333660597203,
@@ -5221,9 +5221,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     1.3113712833493727,
@@ -5457,9 +5457,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     1.3440447533272568,
@@ -5665,9 +5665,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.0003,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.0003,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     1.357519059942469,
@@ -5933,9 +5933,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     0.5231238472179047,
@@ -6057,9 +6057,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     0.5353375818168745,
@@ -6161,9 +6161,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     0.5312042842258491,
@@ -6289,9 +6289,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     0.7109476955025474,
@@ -6417,9 +6417,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     0.7249109242421714,
@@ -6557,9 +6557,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.001,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     0.7218653768394929,
@@ -6705,9 +6705,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 0,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 0,
   "gecmis": [
    [
     0.3962502376882724,
@@ -6793,9 +6793,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 1,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 1,
   "gecmis": [
    [
     0.39926406202073705,
@@ -6897,9 +6897,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 128,
-  "tohum": 2,
+  "learning_rate": 0.003,
+  "batch_size": 128,
+  "seed": 2,
   "gecmis": [
    [
     0.39946598420415763,
@@ -6989,9 +6989,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 0,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 0,
   "gecmis": [
    [
     0.4793268899631729,
@@ -7077,9 +7077,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 1,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 1,
   "gecmis": [
    [
     0.48531017940450255,
@@ -7181,9 +7181,9 @@
  },
  {
   "model": "MLP",
-  "hiz": 0.003,
-  "yigin": 256,
-  "tohum": 2,
+  "learning_rate": 0.003,
+  "batch_size": 256,
+  "seed": 2,
   "gecmis": [
    [
     0.482258381349699,

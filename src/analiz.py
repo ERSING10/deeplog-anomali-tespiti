@@ -1,5 +1,5 @@
 # 4. adım: son modelleri inceler ve basit yöntemlerle karşılaştırır.
-# Önce deneyler.py ve son_egitim.py çalıştırılmalıdır.
+# Önce deneyler.py ve tam_egitim.py çalıştırılmalıdır.
 import numpy as np
 import torch
 import torch.nn as nn
@@ -47,16 +47,16 @@ def modelleri_incele(test):
     bilinen = test.bilinen_olaylar
     sonuclar = []
     for model_adi in MODELLER:
-        for tohum in range(5):
-            model, secilen_k = modeli_yukle(model_adi, tohum)
+        for seed in range(5):
+            model, secilen_k = modeli_yukle(model_adi, seed)
             for kosul in ["tam", "son_yok", "dolgu_yok", "maskeli"]:
                 normal = kosula_gore_siralar(model, test.normal, kosul, bilinen)
                 anomali = kosula_gore_siralar(model, test.anomali, kosul, bilinen)
-                sonuc = {"model": model_adi, "tohum": tohum, "kosul": kosul}
+                sonuc = {"model": model_adi, "seed": seed, "kosul": kosul}
                 sonuc["secilen"] = test.olc(normal, anomali, secilen_k)
                 sonuc["k9"] = test.olc(normal, anomali, 9)
                 sonuclar.append(sonuc)
-            print(model_adi, tohum, "bitti", flush=True)
+            print(model_adi, seed, "bitti", flush=True)
     return sonuclar
 
 

@@ -13,7 +13,7 @@
  "modeller": [
   {
    "model": "LSTM",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "tam",
    "secilen": {
     "TP": 16834,
@@ -44,7 +44,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10656,
@@ -75,7 +75,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10627,
@@ -106,7 +106,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16834,
@@ -137,7 +137,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "tam",
    "secilen": {
     "TP": 16818,
@@ -168,7 +168,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10640,
@@ -199,7 +199,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10606,
@@ -230,7 +230,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16818,
@@ -261,7 +261,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "tam",
    "secilen": {
     "TP": 16770,
@@ -292,7 +292,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10593,
@@ -323,7 +323,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10553,
@@ -354,7 +354,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16770,
@@ -385,7 +385,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "tam",
    "secilen": {
     "TP": 16821,
@@ -416,7 +416,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10644,
@@ -447,7 +447,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10597,
@@ -478,7 +478,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16821,
@@ -509,7 +509,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "tam",
    "secilen": {
     "TP": 16783,
@@ -540,7 +540,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10604,
@@ -571,7 +571,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10562,
@@ -602,7 +602,7 @@
   },
   {
    "model": "LSTM",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16783,
@@ -633,7 +633,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "tam",
    "secilen": {
     "TP": 16403,
@@ -664,7 +664,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10226,
@@ -695,7 +695,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10119,
@@ -726,7 +726,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 0,
+   "seed": 0,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16403,
@@ -757,7 +757,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "tam",
    "secilen": {
     "TP": 16830,
@@ -788,7 +788,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10653,
@@ -819,7 +819,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10576,
@@ -850,7 +850,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 1,
+   "seed": 1,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16830,
@@ -881,7 +881,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "tam",
    "secilen": {
     "TP": 16573,
@@ -912,7 +912,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10396,
@@ -943,7 +943,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10273,
@@ -974,7 +974,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 2,
+   "seed": 2,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16573,
@@ -1005,7 +1005,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "tam",
    "secilen": {
     "TP": 16833,
@@ -1036,7 +1036,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10656,
@@ -1067,7 +1067,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10567,
@@ -1098,7 +1098,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 3,
+   "seed": 3,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16833,
@@ -1129,7 +1129,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "tam",
    "secilen": {
     "TP": 16769,
@@ -1160,7 +1160,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "son_yok",
    "secilen": {
     "TP": 10592,
@@ -1191,7 +1191,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "dolgu_yok",
    "secilen": {
     "TP": 10519,
@@ -1222,7 +1222,7 @@
   },
   {
    "model": "MLP",
-   "tohum": 4,
+   "seed": 4,
    "kosul": "maskeli",
    "secilen": {
     "TP": 16769,

@@ -107,14 +107,14 @@ def secenekleri_oku():
     secenekler.add_argument("--normal", type=int, default=4)        # blok sayısı
     secenekler.add_argument("--anomali", type=int, default=4)       # blok sayısı
     secenekler.add_argument("--bekle", type=float, default=0.03)    # saniye
-    secenekler.add_argument("--tohum", type=int, default=1)     # bloklar değişir
+    secenekler.add_argument("--seed", type=int, default=1)     # bloklar değişir
     return secenekler.parse_args()
 
 
 def main():
     secenek = secenekleri_oku()
-    rastgele = random.Random(secenek.tohum)
-    model, k = modeli_yukle(secenek.model, tohum=0)
+    rastgele = random.Random(secenek.seed)
+    model, k = modeli_yukle(secenek.model, seed=0)
     bloklar = bloklari_sec(rastgele, secenek.normal, secenek.anomali)
 
     print(f"Model: {secenek.model}   h={H}   k={k}   {len(bloklar)} blok\n")

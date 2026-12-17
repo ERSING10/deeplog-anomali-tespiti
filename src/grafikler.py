@@ -82,11 +82,11 @@ def ogrenme_egrisi_ciz(ax, deney):
         egitim_kaybi.append(egitim)
         dogrulama_kaybi.append(dogrulama)
 
-    epoklar = np.arange(1, len(egitim_kaybi) + 1)
+    epochlar = np.arange(1, len(egitim_kaybi) + 1)
     en_iyi = np.argmin(dogrulama_kaybi)
-    ax.plot(epoklar, egitim_kaybi, color=GRI, lw=0.8, ls="--", alpha=0.8)
-    ax.plot(epoklar, dogrulama_kaybi, color=RENK[model_adi], lw=1.1, alpha=0.8)
-    ax.plot(epoklar[en_iyi], dogrulama_kaybi[en_iyi], color=RENK[model_adi],
+    ax.plot(epochlar, egitim_kaybi, color=GRI, lw=0.8, ls="--", alpha=0.8)
+    ax.plot(epochlar, dogrulama_kaybi, color=RENK[model_adi], lw=1.1, alpha=0.8)
+    ax.plot(epochlar[en_iyi], dogrulama_kaybi[en_iyi], color=RENK[model_adi],
             marker=ISARET[model_adi], ms=4, mec="white", mew=0.6, zorder=4)
 
 
@@ -152,7 +152,7 @@ def kesinlik_duyarlilik_grafigi(veri):
 def h_skorlari(veri, model_adi, h, isaretli):
     skorlar = []
     for deney in deneyleri_bul(veri, model_adi, h, isaretli):
-        if deney["tohum"] < 3:
+        if deney["seed"] < 3:
             skor = olcut_degeri(veri, deney, deney["secilen_k"], "f1")
             skorlar.append(skor)
     return skorlar

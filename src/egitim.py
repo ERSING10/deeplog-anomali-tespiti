@@ -5,17 +5,17 @@ from concurrent.futures import ProcessPoolExecutor
 import torch
 import torch.nn.functional as F
 
-EN_FAZLA_EPOK = 100
-SABIR = 10      # doğrulama kaybı bu kadar epok iyileşmezse eğitim durur
+EN_FAZLA_EPOCH = 100
+SABIR = 10      # doğrulama kaybı bu kadar epoch iyileşmezse eğitim durur
 AYNI_ANDA = 7   # aynı anda yürüyen eğitim sayısı
 
 
 # Eğitim verisinin üzerinden bir kez geçer, ortalama eğitim kaybını döndürür.
-def bir_epok_egit(model, eniyileyici, X, y, yigin):
+def bir_epoch_egit(model, eniyileyici, X, y, batch_size):
     model.train()
     toplam_kayip = 0.0
     karisik_sira = torch.randperm(len(y))
-    for secilenler in karisik_sira.split(yigin):
+    for secilenler in karisik_sira.split(batch_size):
         tahmin = model(X[secilenler])
         kayip = F.cross_entropy(tahmin, y[secilenler])
 
@@ -33,18 +33,18 @@ def kayip_hesapla(model, X, y):
     return F.cross_entropy(model(X), y).item()
 
 
-# Doğrulama kaybı iyileşmeyi bırakınca durur, modeli en iyi epoktaki hâline döndürür.
-def erken_durdurarak_egit(model, egitim, dogrulama, hiz, yigin):
+# Doğrulama kaybı iyileşmeyi bırakınca durur, modeli en iyi epoch'taki hâline döndürür.
+def erken_durdurarak_egit(model, egitim, dogrulama, learning_rate, batch_size):
     X_egitim, y_egitim = egitim
     X_dogrulama, y_dogrulama = dogrulama
-    eniyileyici = torch.optim.Adam(model.parameters(), lr=hiz)
+    eniyileyici = torch.optim.Adam(model.parameters(), lr=learning_rate)
 
     en_dusuk_kayip = float("inf")
     en_iyi_agirliklar = None
     bekleme = 0
     gecmis = []
-    for epok in range(EN_FAZLA_EPOK):
-        egitim_kaybi = bir_epok_egit(model, eniyileyici, X_egitim, y_egitim, yigin)
+    for epoch in range(EN_FAZLA_EPOCH):
+        egitim_kaybi = bir_epoch_egit(model, eniyileyici, X_egitim, y_egitim, batch_size)
         dogrulama_kaybi = kayip_hesapla(model, X_dogrulama, y_dogrulama)
         gecmis.append((egitim_kaybi, dogrulama_kaybi))
 
@@ -61,12 +61,12 @@ def erken_durdurarak_egit(model, egitim, dogrulama, hiz, yigin):
     return gecmis
 
 
-# Epok sayısı önceden bellidir, doğrulama verisi kullanılmaz.
-def sabit_epok_egit(model, egitim, hiz, yigin, epok_sayisi):
+# Epoch sayısı önceden bellidir, doğrulama verisi kullanılmaz.
+def sabit_epoch_egit(model, egitim, learning_rate, batch_size, epoch_sayisi):
     X, y = egitim
-    eniyileyici = torch.optim.Adam(model.parameters(), lr=hiz)
-    for epok in range(epok_sayisi):
-        bir_epok_egit(model, eniyileyici, X, y, yigin)
+    eniyileyici = torch.optim.Adam(model.parameters(), lr=learning_rate)
+    for epoch in range(epoch_sayisi):
+        bir_epoch_egit(model, eniyileyici, X, y, batch_size)
 
 
 def tek_cekirdek_kullan():

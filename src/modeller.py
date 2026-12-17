@@ -41,24 +41,24 @@ class MLPModel(nn.Module):
 MODELLER = {"LSTM": LSTMModel, "MLP": MLPModel}
 
 
-# Tohum sabit olduğu için model her çalıştırmada aynı ağırlıklarla başlar.
-def model_kur(model_adi, h, tohum):
-    torch.manual_seed(tohum)
+# Seed sabit olduğu için model her çalıştırmada aynı ağırlıklarla başlar.
+def model_kur(model_adi, h, seed):
+    torch.manual_seed(seed)
     return MODELLER[model_adi](h)
 
 
-def model_yolu(model_adi, tohum):
-    return SONUC_KLASORU / "modeller" / f"son_{model_adi}_tohum{tohum}.pt"
+def model_yolu(model_adi, seed):
+    return SONUC_KLASORU / "modeller" / f"{model_adi}_seed{seed}.pt"
 
 
-def modeli_kaydet(model, model_adi, h, tohum, k):
+def modeli_kaydet(model, model_adi, h, seed, k):
     kayit = {"agirlik": model.state_dict(), "k": k, "h": h}
-    torch.save(kayit, model_yolu(model_adi, tohum))
+    torch.save(kayit, model_yolu(model_adi, seed))
 
 
 # Eğitilmiş modeli ve onun için seçilen k değerini döndürür.
-def modeli_yukle(model_adi, tohum):
-    kayit = torch.load(model_yolu(model_adi, tohum))
+def modeli_yukle(model_adi, seed):
+    kayit = torch.load(model_yolu(model_adi, seed))
     model = MODELLER[model_adi](kayit["h"])
     model.load_state_dict(kayit["agirlik"])
     return model, kayit["k"]

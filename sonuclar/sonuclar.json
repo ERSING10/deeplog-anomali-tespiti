@@ -27,9 +27,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 197.6030924320221,
    "gecmis": [
     [
@@ -238,9 +238,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 119.66711688041687,
    "gecmis": [
     [
@@ -385,9 +385,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 148.08420944213867,
    "gecmis": [
     [
@@ -552,9 +552,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 196.98741936683655,
    "gecmis": [
     [
@@ -735,9 +735,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 164.06340312957764,
    "gecmis": [
     [
@@ -894,9 +894,9 @@
    "model": "LSTM",
    "h": 3,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 256.1896433830261,
    "gecmis": [
     [
@@ -1117,9 +1117,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 252.33649373054504,
    "gecmis": [
     [
@@ -1344,9 +1344,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 184.33975076675415,
    "gecmis": [
     [
@@ -1539,9 +1539,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 239.22943234443665,
    "gecmis": [
     [
@@ -1774,9 +1774,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 240.31971168518066,
    "gecmis": [
     [
@@ -1961,9 +1961,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 281.0833396911621,
    "gecmis": [
     [
@@ -2168,9 +2168,9 @@
    "model": "LSTM",
    "h": 5,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 259.1638174057007,
    "gecmis": [
     [
@@ -2363,9 +2363,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 191.8927047252655,
    "gecmis": [
     [
@@ -2550,9 +2550,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 197.05094861984253,
    "gecmis": [
     [
@@ -2741,9 +2741,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 201.8413860797882,
    "gecmis": [
     [
@@ -2936,9 +2936,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 339.58284163475037,
    "gecmis": [
     [
@@ -3123,9 +3123,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 393.5384750366211,
    "gecmis": [
     [
@@ -3330,9 +3330,9 @@
    "model": "LSTM",
    "h": 8,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 438.40968084335327,
    "gecmis": [
     [
@@ -3553,9 +3553,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 173.0807888507843,
    "gecmis": [
     [
@@ -3732,9 +3732,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 257.47382402420044,
    "gecmis": [
     [
@@ -3967,9 +3967,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 184.06828927993774,
    "gecmis": [
     [
@@ -4154,9 +4154,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": false,
-   "tohum": 3,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 3,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 209.26751565933228,
    "gecmis": [
     [
@@ -4357,9 +4357,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": false,
-   "tohum": 4,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 4,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 203.73389148712158,
    "gecmis": [
     [
@@ -4556,9 +4556,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 438.06811809539795,
    "gecmis": [
     [
@@ -4751,9 +4751,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 480.9163730144501,
    "gecmis": [
     [
@@ -4958,9 +4958,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 466.3126244544983,
    "gecmis": [
     [
@@ -5161,9 +5161,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": true,
-   "tohum": 3,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 3,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 395.98825550079346,
    "gecmis": [
     [
@@ -5344,9 +5344,9 @@
    "model": "LSTM",
    "h": 10,
    "isaretli": true,
-   "tohum": 4,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 4,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 388.61764335632324,
    "gecmis": [
     [
@@ -5523,9 +5523,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 229.47136855125427,
    "gecmis": [
     [
@@ -5754,9 +5754,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 286.17074489593506,
    "gecmis": [
     [
@@ -6025,9 +6025,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 248.20798635482788,
    "gecmis": [
     [
@@ -6272,9 +6272,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 540.1904170513153,
    "gecmis": [
     [
@@ -6483,9 +6483,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 549.6220390796661,
    "gecmis": [
     [
@@ -6702,9 +6702,9 @@
    "model": "LSTM",
    "h": 12,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.003,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.003,
+   "batch_size": 128,
    "egitim_suresi_sn": 377.14720726013184,
    "gecmis": [
     [
@@ -6861,9 +6861,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 22.48411536216736,
    "gecmis": [
     [
@@ -7020,9 +7020,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 36.907155990600586,
    "gecmis": [
     [
@@ -7231,9 +7231,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 40.92563319206238,
    "gecmis": [
     [
@@ -7462,9 +7462,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 39.99215316772461,
    "gecmis": [
     [
@@ -7661,9 +7661,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 47.496253490448,
    "gecmis": [
     [
@@ -7872,9 +7872,9 @@
    "model": "MLP",
    "h": 3,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 30.62918972969055,
    "gecmis": [
     [
@@ -8027,9 +8027,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 26.70010256767273,
    "gecmis": [
     [
@@ -8198,9 +8198,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 32.670612812042236,
    "gecmis": [
     [
@@ -8385,9 +8385,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 35.808419942855835,
    "gecmis": [
     [
@@ -8584,9 +8584,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 48.16498613357544,
    "gecmis": [
     [
@@ -8783,9 +8783,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 44.37333559989929,
    "gecmis": [
     [
@@ -8966,9 +8966,9 @@
    "model": "MLP",
    "h": 5,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 39.34539484977722,
    "gecmis": [
     [
@@ -9133,9 +9133,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 29.656786680221558,
    "gecmis": [
     [
@@ -9328,9 +9328,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 26.51051163673401,
    "gecmis": [
     [
@@ -9515,9 +9515,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 40.793978691101074,
    "gecmis": [
     [
@@ -9754,9 +9754,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 52.444005489349365,
    "gecmis": [
     [
@@ -9941,9 +9941,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 48.541213512420654,
    "gecmis": [
     [
@@ -10124,9 +10124,9 @@
    "model": "MLP",
    "h": 8,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 34.18270945549011,
    "gecmis": [
     [
@@ -10275,9 +10275,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 25.26385259628296,
    "gecmis": [
     [
@@ -10438,9 +10438,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 29.558364629745483,
    "gecmis": [
     [
@@ -10625,9 +10625,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 35.71681094169617,
    "gecmis": [
     [
@@ -10824,9 +10824,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": false,
-   "tohum": 3,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 3,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 26.53665852546692,
    "gecmis": [
     [
@@ -10991,9 +10991,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": false,
-   "tohum": 4,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 4,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 24.468140363693237,
    "gecmis": [
     [
@@ -11158,9 +11158,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 57.79247498512268,
    "gecmis": [
     [
@@ -11337,9 +11337,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 50.380709648132324,
    "gecmis": [
     [
@@ -11496,9 +11496,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 61.062151193618774,
    "gecmis": [
     [
@@ -11679,9 +11679,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": true,
-   "tohum": 3,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 3,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 49.86128616333008,
    "gecmis": [
     [
@@ -11842,9 +11842,9 @@
    "model": "MLP",
    "h": 10,
    "isaretli": true,
-   "tohum": 4,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 4,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 50.10448122024536,
    "gecmis": [
     [
@@ -12013,9 +12013,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": false,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 17.60660171508789,
    "gecmis": [
     [
@@ -12172,9 +12172,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": false,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 18.68779730796814,
    "gecmis": [
     [
@@ -12331,9 +12331,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": false,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 23.12454915046692,
    "gecmis": [
     [
@@ -12510,9 +12510,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": true,
-   "tohum": 0,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 0,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 43.136101722717285,
    "gecmis": [
     [
@@ -12657,9 +12657,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": true,
-   "tohum": 1,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 1,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 47.349533796310425,
    "gecmis": [
     [
@@ -12828,9 +12828,9 @@
    "model": "MLP",
    "h": 12,
    "isaretli": true,
-   "tohum": 2,
-   "ogrenme_hizi": 0.001,
-   "yigin": 128,
+   "seed": 2,
+   "learning_rate": 0.001,
+   "batch_size": 128,
    "egitim_suresi_sn": 38.68290162086487,
    "gecmis": [
     [

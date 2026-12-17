@@ -2,8 +2,8 @@
  {
   "model": "LSTM",
   "isaretli": false,
-  "tohum": 0,
-  "epok": 19,
+  "seed": 0,
+  "epoch": 19,
   "secilen_k": 5,
   "k9": {
    "TP": 9020,
@@ -25,8 +25,8 @@
  {
   "model": "LSTM",
   "isaretli": false,
-  "tohum": 1,
-  "epok": 33,
+  "seed": 1,
+  "epoch": 33,
   "secilen_k": 5,
   "k9": {
    "TP": 9426,
@@ -48,8 +48,8 @@
  {
   "model": "LSTM",
   "isaretli": false,
-  "tohum": 2,
-  "epok": 21,
+  "seed": 2,
+  "epoch": 21,
   "secilen_k": 5,
   "k9": {
    "TP": 9103,
@@ -71,8 +71,8 @@
  {
   "model": "LSTM",
   "isaretli": false,
-  "tohum": 3,
-  "epok": 25,
+  "seed": 3,
+  "epoch": 25,
   "secilen_k": 5,
   "k9": {
    "TP": 10506,
@@ -94,8 +94,8 @@
  {
   "model": "LSTM",
   "isaretli": false,
-  "tohum": 4,
-  "epok": 24,
+  "seed": 4,
+  "epoch": 24,
   "secilen_k": 5,
   "k9": {
    "TP": 9285,
@@ -117,8 +117,8 @@
  {
   "model": "LSTM",
   "isaretli": true,
-  "tohum": 0,
-  "epok": 23,
+  "seed": 0,
+  "epoch": 23,
   "secilen_k": 5,
   "k9": {
    "TP": 16650,
@@ -140,8 +140,8 @@
  {
   "model": "LSTM",
   "isaretli": true,
-  "tohum": 1,
-  "epok": 26,
+  "seed": 1,
+  "epoch": 26,
   "secilen_k": 5,
   "k9": {
    "TP": 9811,
@@ -163,8 +163,8 @@
  {
   "model": "LSTM",
   "isaretli": true,
-  "tohum": 2,
-  "epok": 25,
+  "seed": 2,
+  "epoch": 25,
   "secilen_k": 6,
   "k9": {
    "TP": 14722,
@@ -186,8 +186,8 @@
  {
   "model": "LSTM",
   "isaretli": true,
-  "tohum": 3,
-  "epok": 20,
+  "seed": 3,
+  "epoch": 20,
   "secilen_k": 6,
   "k9": {
    "TP": 11672,
@@ -209,8 +209,8 @@
  {
   "model": "LSTM",
   "isaretli": true,
-  "tohum": 4,
-  "epok": 19,
+  "seed": 4,
+  "epoch": 19,
   "secilen_k": 7,
   "k9": {
    "TP": 11836,
@@ -232,8 +232,8 @@
  {
   "model": "MLP",
   "isaretli": false,
-  "tohum": 0,
-  "epok": 15,
+  "seed": 0,
+  "epoch": 15,
   "secilen_k": 6,
   "k9": {
    "TP": 9742,
@@ -255,8 +255,8 @@
  {
   "model": "MLP",
   "isaretli": false,
-  "tohum": 1,
-  "epok": 21,
+  "seed": 1,
+  "epoch": 21,
   "secilen_k": 5,
   "k9": {
    "TP": 9424,
@@ -278,8 +278,8 @@
  {
   "model": "MLP",
   "isaretli": false,
-  "tohum": 2,
-  "epok": 24,
+  "seed": 2,
+  "epoch": 24,
   "secilen_k": 4,
   "k9": {
    "TP": 9602,
@@ -301,8 +301,8 @@
  {
   "model": "MLP",
   "isaretli": false,
-  "tohum": 3,
-  "epok": 16,
+  "seed": 3,
+  "epoch": 16,
   "secilen_k": 5,
   "k9": {
    "TP": 9464,
@@ -324,8 +324,8 @@
  {
   "model": "MLP",
   "isaretli": false,
-  "tohum": 4,
-  "epok": 16,
+  "seed": 4,
+  "epoch": 16,
   "secilen_k": 5,
   "k9": {
    "TP": 9154,
@@ -347,8 +347,8 @@
  {
   "model": "MLP",
   "isaretli": true,
-  "tohum": 0,
-  "epok": 19,
+  "seed": 0,
+  "epoch": 19,
   "secilen_k": 6,
   "k9": {
    "TP": 15854,
@@ -370,8 +370,8 @@
  {
   "model": "MLP",
   "isaretli": true,
-  "tohum": 1,
-  "epok": 14,
+  "seed": 1,
+  "epoch": 14,
   "secilen_k": 5,
   "k9": {
    "TP": 16163,
@@ -393,8 +393,8 @@
  {
   "model": "MLP",
   "isaretli": true,
-  "tohum": 2,
-  "epok": 20,
+  "seed": 2,
+  "epoch": 20,
   "secilen_k": 6,
   "k9": {
    "TP": 11385,
@@ -416,8 +416,8 @@
  {
   "model": "MLP",
   "isaretli": true,
-  "tohum": 3,
-  "epok": 15,
+  "seed": 3,
+  "epoch": 15,
   "secilen_k": 5,
   "k9": {
    "TP": 16012,
@@ -439,8 +439,8 @@
  {
   "model": "MLP",
   "isaretli": true,
-  "tohum": 4,
-  "epok": 17,
+  "seed": 4,
+  "epoch": 17,
   "secilen_k": 5,
   "k9": {
    "TP": 15875,
